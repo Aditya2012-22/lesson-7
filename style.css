@@ -1,0 +1,30 @@
+h3{
+    color:aqua;
+    font-family:'Courier New', Courier, monospace;
+}
+
+/*external css*/
+
+p{
+    font-family:'Lucida Sans';
+    font-weight:bold;
+    font-style:italic;
+    color:red
+}
+
+#myid{
+    font-style:normal;
+    font-family: 'Times New Roman', Times, serif;
+    color:gold
+}
+.myclass{
+    color:rgb(90, 209, 31)
+}
+h4,h5{
+    font-family:Cambria;
+    color:mediumblue
+}
+
+*{
+    background-color: blanchedalmond;
+}
